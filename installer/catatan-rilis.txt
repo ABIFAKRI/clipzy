@@ -1,8 +1,2 @@
-- Memperbaiki Clipzy yang langsung tertutup saat dibuka di sebagian HP dan komputer dengan kartu grafis lama.
-- Video yang baru direkam ditunggu sampai kamera selesai menyimpannya. Bila video tidak bisa dibaca, alasannya kini ditampilkan.
-- Windows: Clipzy tidak lagi membutuhkan Visual C++ yang terpasang terpisah.
-- Windows: bila Clipzy berhenti mendadak, muncul pesan beserta lokasi log crash. Log hanya ada di komputer Anda.
-- Windows: timeline yang diperbesar bisa digeser dengan menarik bilah di bawahnya.
-- Agent AI: teks subtitle hanya dikirim bila Anda mengizinkan teks ucapan.
-- Server AI lokal: API key perlu diisi ulang sekali. Untuk server di luar komputer ini, alamatnya harus https://.
+- Rilis pertama Clipzy: nama, logo, dan alamat pembaruan baru.
 - Kode sumber FFmpeg (GPL) yang dipakai Clipzy: https://github.com/thumanggors/cancut/releases/tag/sumber-ffmpeg-n8.1.4-9.1
